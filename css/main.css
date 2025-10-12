@@ -1,0 +1,27 @@
+/* Navbar */
+
+.nav-link{
+    color: #2C6DCF;
+    font-family: Jetbrains Mono;
+    font-weight: bold;
+}
+
+.navbar {
+    padding: 25px 50px;
+    background-color: aqua;
+}
+
+.button {
+    background-color: #2C6DCF;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    border-radius: 50px;
+
+    font-family: Jetbrains Mono;
+    font-weight: bold;
+}
