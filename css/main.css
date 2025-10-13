@@ -5,7 +5,7 @@
     font-family: Jetbrains Mono;
     font-weight: bold;
     padding: 20px;
-    margin-left: 20px;
+    margin-right: 20px;
 }
 
 .navbar {
@@ -23,7 +23,7 @@
     border-radius: 50px;
     align-items: center;
     margin-top: 12px;
-    margin-left: 20px;
+
 
     font-family: Jetbrains Mono;
     font-weight: bold;
